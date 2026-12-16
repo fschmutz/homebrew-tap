@@ -12,8 +12,8 @@
 # and attaches the result, pinned to that zip's sha256, to the release; that
 # asset is the cask to install, and brew verifies its checksum.
 cask "claude-usage-panel" do
-  version "3.13.0"
-  sha256 "34b0cde4c63e4c34af0ad2fde0ef080798643e8b192d9251492d9daa9baa78b4"
+  version "3.14.0"
+  sha256 "a03dfb9c886d45cf19ac6e66b5e7e7acc8be09a4f2ddff828226eea411aa3751"
 
   url "https://github.com/fschmutz/claude-usage-panel/releases/download/v#{version}/ClaudeUsagePanel-macos.zip"
   name "Claude Usage Panel"
